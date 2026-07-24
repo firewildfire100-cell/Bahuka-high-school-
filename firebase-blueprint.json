@@ -1,0 +1,26 @@
+{
+  "entities": {
+    "admissions": {
+      "title": "Admission Applications",
+      "description": "Online admission applications submitted by students",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "studentName": { "type": "string" },
+        "fatherName": { "type": "string" },
+        "motherName": { "type": "string" },
+        "appliedClass": { "type": "string" },
+        "group": { "type": "string" },
+        "gender": { "type": "string" },
+        "birthDate": { "type": "string" },
+        "phone": { "type": "string" },
+        "address": { "type": "string" },
+        "previousSchool": { "type": "string" },
+        "submittedAt": { "type": "string" },
+        "status": { "type": "string" },
+        "adminComment": { "type": "string" }
+      },
+      "required": ["studentName", "fatherName", "appliedClass", "phone", "status"]
+    }
+  }
+}

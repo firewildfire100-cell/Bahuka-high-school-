@@ -1,0 +1,6 @@
+{
+  "name": "Bahuka High School ERP",
+  "description": "Bahuka High School ERP & Web Portal - Sirajganj Sadar, Sirajganj, Bangladesh (EIIN: 131220, Code: 3765)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
